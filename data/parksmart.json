@@ -1,0 +1,547 @@
+{
+  "users": [
+    {
+      "user_id": "ADM1",
+      "name": "Alex Admin",
+      "email": "admin@uni.edu",
+      "role": "admin",
+      "password_hash": "94c8027d4e48686e0a6fd9661a73b0ba1786b6c4534a044ea9ad05aeec7e30e1",
+      "staff_id": "S-100"
+    },
+    {
+      "user_id": "FIN1",
+      "name": "Fatma Finance",
+      "email": "finance@uni.edu",
+      "role": "finance",
+      "password_hash": "f8f872dda3dc09e9cb4a61197f2dfd54f9ff61c2390fd79b18ec07d99a573631",
+      "staff_id": "S-200"
+    },
+    {
+      "user_id": "GRD1",
+      "name": "Gamal Guard",
+      "email": "guard@uni.edu",
+      "role": "guard",
+      "password_hash": "8ce01f775f1d20866c9118c0177357abb5892f6c77ea83572faa473b4e347ae4",
+      "badge_no": "B-17"
+    },
+    {
+      "user_id": "DRV1",
+      "name": "Sara Student",
+      "email": "sara@uni.edu",
+      "role": "driver",
+      "password_hash": "b627e5a6b4a45939a8c768fae36cc960f9e06d0ec7b13f676282ad9bbf1c41fc",
+      "university_id": "20255048",
+      "has_disability": false
+    },
+    {
+      "user_id": "DRV2",
+      "name": "Omar Driver",
+      "email": "omar@uni.edu",
+      "role": "driver",
+      "password_hash": "f07123e9285c586a8c07c0a0b58339456c27ee4acd67425638c1c428682eaa8b",
+      "university_id": "20256018",
+      "has_disability": true
+    }
+  ],
+  "vehicles": [],
+  "permits": [],
+  "passes": [],
+  "payments": [],
+  "lots": [
+    {
+      "lot_id": "L001",
+      "name": "Lot A",
+      "spaces": [
+        {
+          "space_id": "L001-S001",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S002",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S003",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S004",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S005",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S006",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S007",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S008",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S009",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S010",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S011",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S012",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S013",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S014",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S015",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S016",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S017",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S018",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S019",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S020",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S021",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S022",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S023",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S024",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S025",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S026",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S027",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S028",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S029",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S030",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S031",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S032",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S033",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S034",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S035",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S036",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S037",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S038",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S039",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S040",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S041",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S042",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S043",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S044",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-S045",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-A001",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-A002",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-A003",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-A004",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L001-A005",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        }
+      ]
+    },
+    {
+      "lot_id": "L002",
+      "name": "Lot B",
+      "spaces": [
+        {
+          "space_id": "L002-S001",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S002",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S003",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S004",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S005",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S006",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S007",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S008",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S009",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S010",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S011",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S012",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S013",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S014",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S015",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S016",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S017",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S018",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S019",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-S020",
+          "type": "standard",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-A001",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        },
+        {
+          "space_id": "L002-A002",
+          "type": "accessible",
+          "status": "Free",
+          "occupant_plate": ""
+        }
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "G001",
+      "lot_id": "L001",
+      "direction": "in",
+      "online": true,
+      "last_action": "closed"
+    },
+    {
+      "gate_id": "G002",
+      "lot_id": "L001",
+      "direction": "out",
+      "online": true,
+      "last_action": "closed"
+    },
+    {
+      "gate_id": "G003",
+      "lot_id": "L002",
+      "direction": "in",
+      "online": true,
+      "last_action": "closed"
+    },
+    {
+      "gate_id": "G004",
+      "lot_id": "L002",
+      "direction": "out",
+      "online": true,
+      "last_action": "closed"
+    }
+  ],
+  "logs": [],
+  "reservations": [],
+  "violations": [],
+  "fines": [],
+  "appeals": [],
+  "settings": {
+    "hourly_rate": 5.0,
+    "daily_rate": 30.0,
+    "fine_table": {
+      "no permit": 100.0,
+      "wrong zone": 50.0,
+      "overstay": 30.0,
+      "blocking": 40.0,
+      "accessible space misuse": 150.0
+    }
+  },
+  "counters": {
+    "L": 2,
+    "G": 4
+  },
+  "audit_log": []
+}
