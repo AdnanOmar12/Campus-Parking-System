@@ -1,0 +1,2 @@
+# ParkSmart uses only the Python standard library (Python 3.9 or newer).
+# Optional: pytest can run the same tests ->  pip install pytest

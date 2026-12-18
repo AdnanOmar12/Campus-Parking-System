@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/parksmart.json
+.venv/
+.idea/
+.vscode/
